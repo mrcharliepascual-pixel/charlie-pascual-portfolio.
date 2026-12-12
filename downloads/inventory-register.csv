@@ -1,0 +1,5 @@
+Item,Category,Quantity On Hand,Reorder Level,Supplier,Review Status
+Packaging boxes,Packaging,24,20,Supplier A,Monitor
+Paper cups,Consumables,8,25,Supplier B,Review reorder
+Cleaning supplies,Maintenance,15,10,Supplier C,Monitor
+Napkins,Consumables,5,30,Supplier B,Review reorder
